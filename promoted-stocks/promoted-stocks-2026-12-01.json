@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-01",
+  "totalHighRiskStocks": 143,
+  "promotedStocks": [
+    {
+      "symbol": "ASCC",
+      "name": "Aristocrat Group Corp.",
+      "riskScore": 17,
+      "price": 0.15,
+      "marketCap": "6.5M",
+      "tier": "STRUCTURAL",
+      "platforms": [
+        "StockTwits"
+      ],
+      "redFlags": [
+        "Stock price is below $5 ($0.15), often associated with penny stocks and higher manipulation risk",
+        "Small market cap ($6.5M) - small caps are more vulnerable to manipulation",
+        "Very low trading liquidity ($2K daily volume) - easier to manipulate prices",
+        "Traded on OTC markets (OTC) - less regulatory oversight than major exchanges",
+        "Extreme price spike of 131% in the last 7 trading days - classic pump pattern",
+        "Trading volume is 4.0x the 30-day average - extreme unusual activity",
+        "Significant price anomaly detected (Z-score: 3.2) - statistically unusual price behavior",
+        "Extreme price surge: 131% gain - rapid appreciation without clear catalyst",
+        "Extremely overbought (RSI: 80) - price may be unsustainably high",
+        "High volatility: 26.9% daily swings - erratic price movement increases risk"
+      ],
+      "sources": [
+        "StockTwits: 10 mentions (real)"
+      ],
+      "assessment": "10 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 4/100.",
+      "socialCoverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "YouTube",
+          "StockTwits"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform"
+        ],
+        "rateLimitedPlatforms": []
+      }
+    },
+    {
+      "symbol": "EMOTF",
+      "name": "Emerita Resources Corp.",
+      "riskScore": 16,
+      "price": 0.1086,
+      "marketCap": "32.2M",
+      "tier": "STRUCTURAL",
+      "platforms": [
+        "StockTwits"
+      ],
+      "redFlags": [
+        "Stock price is below $5 ($0.11), often associated with penny stocks and higher manipulation risk",
+        "Small market cap ($32.2M) - small caps are more vulnerable to manipulation",
+        "Very low trading liquidity ($23K daily volume) - easier to manipulate prices",
+        "Traded on OTC markets (OTC) - less regulatory oversight than major exchanges",
+        "Extreme price spike of 27% in the last 7 trading days - classic pump pattern",
+        "Trading volume is 2.9x the 30-day average - unusual activity",
+        "Price surged 29.3% in 3 days",
+        "Price gains accelerating over 3 consecutive days (29.3% total)",
+        "Unusual price movement detected (Z-score: 2.7) - may indicate manipulation",
+        "Unusual trading volume: 8.4x normal - could signal coordinated buying",
+        "High volatility: 9.2% daily swings - erratic price movement increases risk"
+      ],
+      "sources": [
+        "StockTwits: 30 mentions (real)"
+      ],
+      "assessment": "30 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 2/100.",
+      "socialCoverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "StockTwits"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform",
+          "YouTube"
+        ],
+        "rateLimitedPlatforms": []
+      }
+    },
+    {
+      "symbol": "KRFG",
+      "name": "King Resources, Inc",
+      "riskScore": 16,
+      "price": 1.24,
+      "marketCap": "13.5M",
+      "tier": "STRUCTURAL",
+      "platforms": [
+        "StockTwits"
+      ],
+      "redFlags": [
+        "Stock price is below $5 ($1.24), often associated with penny stocks and higher manipulation risk",
+        "Small market cap ($13.5M) - small caps are more vulnerable to manipulation",
+        "Very low trading liquidity ($17K daily volume) - easier to manipulate prices",
+        "Traded on OTC markets (OTC) - less regulatory oversight than major exchanges",
+        "Extreme price spike of 439% in the last 7 trading days - classic pump pattern",
+        "Trading volume is 3.7x the 30-day average - unusual activity",
+        "Price surged 168.4% in 3 days",
+        "3-day volume 2.1x above 30-day average",
+        "Extreme price movement detected (Z-score: 29.3) - statistically unusual price behavior",
+        "Unusual trading volume: 8.7x normal - could signal coordinated buying",
+        "Extreme price surge: 439% gain - rapid appreciation without clear catalyst",
+        "Extremely overbought (RSI: 98) - price may be unsustainably high",
+        "High volatility: 22.3% daily swings - erratic price movement increases risk"
+      ],
+      "sources": [
+        "StockTwits: 30 mentions (real)"
+      ],
+      "assessment": "30 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 7/100.",
+      "socialCoverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "StockTwits",
+          "Multi-Platform"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform",
+          "YouTube"
+        ],
+        "rateLimitedPlatforms": []
+      }
+    },
+    {
+      "symbol": "MNXXF",
+      "name": "Manganese X Energy Corp.",
+      "riskScore": 16,
+      "price": 0.0635,
+      "marketCap": "15.5M",
+      "tier": "STRUCTURAL",
+      "platforms": [
+        "StockTwits"
+      ],
+      "redFlags": [
+        "Stock price is below $5 ($0.06), often associated with penny stocks and higher manipulation risk",
+        "Small market cap ($15.5M) - small caps are more vulnerable to manipulation",
+        "Very low trading liquidity ($5K daily volume) - easier to manipulate prices",
+        "Traded on OTC markets (OTC) - less regulatory oversight than major exchanges",
+        "Extreme price spike of 28% in the last 7 trading days - classic pump pattern",
+        "Price surged 28.8% in 3 days",
+        "3-day volume 2.0x above 30-day average",
+        "Extreme price movement detected (Z-score: 4.6) - statistically unusual price behavior",
+        "Unusual trading volume: 5.1x normal - could signal coordinated buying",
+        "High volatility: 9.6% daily swings - erratic price movement increases risk"
+      ],
+      "sources": [
+        "StockTwits: 30 mentions (real)"
+      ],
+      "assessment": "30 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 2/100.",
+      "socialCoverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "StockTwits"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform",
+          "YouTube"
+        ],
+        "rateLimitedPlatforms": []
+      }
+    },
+    {
+      "symbol": "OGOFF",
+      "name": "Organto Foods Inc.",
+      "riskScore": 16,
+      "price": 0.195,
+      "marketCap": "29.2M",
+      "tier": "STRUCTURAL",
+      "platforms": [
+        "StockTwits"
+      ],
+      "redFlags": [
+        "Stock price is below $5 ($0.20), often associated with penny stocks and higher manipulation risk",
+        "Small market cap ($29.2M) - small caps are more vulnerable to manipulation",
+        "Very low trading liquidity ($5K daily volume) - easier to manipulate prices",
+        "Traded on OTC markets (OTC) - less regulatory oversight than major exchanges",
+        "Significant price spike of 17% in the last 7 trading days",
+        "Trading volume is 2.3x the 30-day average - unusual activity",
+        "Price surged 41.5% in 3 days",
+        "Extreme price movement detected (Z-score: 4.4) - statistically unusual price behavior",
+        "High volatility: 10.9% daily swings - erratic price movement increases risk"
+      ],
+      "sources": [
+        "StockTwits: 12 mentions (real)"
+      ],
+      "assessment": "12 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 13/100.",
+      "socialCoverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "StockTwits"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform",
+          "YouTube"
+        ],
+        "rateLimitedPlatforms": [
+          "Multi-Platform"
+        ]
+      }
+    }
+  ]
+}

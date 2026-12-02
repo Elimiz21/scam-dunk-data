@@ -1,0 +1,315 @@
+{
+  "scanDate": "2026-12-01",
+  "publication": null,
+  "eligibleCandidates": 26,
+  "tickersSubmitted": 50,
+  "tickersActuallySearched": 50,
+  "totalScanned": 0,
+  "socialMediaScannedCount": 0,
+  "partialEvidenceCount": 5,
+  "highPromotionCount": 0,
+  "mediumPromotionCount": 0,
+  "results": [
+    {
+      "symbol": "ASCC",
+      "name": "Aristocrat Group Corp.",
+      "riskScore": 17,
+      "signals": [
+        "MICROCAP_PRICE",
+        "SMALL_MARKET_CAP",
+        "MICRO_LIQUIDITY",
+        "OTC_EXCHANGE",
+        "SPIKE_7D",
+        "VOLUME_EXPLOSION",
+        "PRICE_ANOMALY",
+        "EXTREME_SURGE",
+        "OVERBOUGHT_RSI",
+        "HIGH_VOLATILITY"
+      ],
+      "hasLegitimateNews": false,
+      "newsAnalysis": "E1 concerns Abbott Laboratories (ABT), while E2 concerns Canadian Natural Resources (CNQ), not Aristocrat Group Corp. Neither substantiates a material ASCC event within the scan window that could explain its price surge or increased volume.",
+      "recentNews": [
+        {
+          "title": "Abbott Laboratories: A Dividend Aristocrat Entering Its Next Growth Chapter",
+          "date": "2026-11-30 07:15:00",
+          "source": "seekingalpha.com",
+          "url": "https://seekingalpha.com/article/4972882-abbott-laboratories-stock-dividend-aristocrat-entering-its-next-growth-chapter"
+        },
+        {
+          "title": "Canadian Natural Resources: Buy The Dip In This Dividend Aristocrat",
+          "date": "2026-11-24 09:09:56",
+          "source": "seekingalpha.com",
+          "url": "https://seekingalpha.com/article/4971433-canadian-natural-resources-stock-buy-dip-this-dividend-aristocrat"
+        }
+      ],
+      "socialMediaMentions": [
+        {
+          "platform": "StockTwits",
+          "source": "real",
+          "mentionsFound": 10,
+          "activityLevel": "high",
+          "promotionRisk": "low"
+        }
+      ],
+      "overallPromotionScore": 4,
+      "promotionRiskLevel": "low",
+      "hasRealSocialEvidence": true,
+      "potentialPromoters": [],
+      "overallAssessment": "10 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 4/100.",
+      "coverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "YouTube",
+          "StockTwits"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform"
+        ],
+        "rateLimitedPlatforms": []
+      },
+      "scanDate": "2026-12-01"
+    },
+    {
+      "symbol": "EMOTF",
+      "name": "Emerita Resources Corp.",
+      "riskScore": 16,
+      "signals": [
+        "MICROCAP_PRICE",
+        "SMALL_MARKET_CAP",
+        "MICRO_LIQUIDITY",
+        "OTC_EXCHANGE",
+        "SPIKE_7D",
+        "VOLUME_EXPLOSION",
+        "SPIKE_3D",
+        "PRICE_ACCELERATION",
+        "PRICE_ANOMALY",
+        "VOLUME_ANOMALY",
+        "HIGH_VOLATILITY"
+      ],
+      "hasLegitimateNews": false,
+      "newsAnalysis": "The November 24 release schedules a shareholder meeting to consider previously requested director replacements. It reports neither financing nor completed management changes, so the duplicated evidence does not substantiate an eligible material event explaining the price and volume increases.",
+      "recentNews": [
+        {
+          "title": "Emerita Announces Date for Annual General and Special Meeting of Shareholders",
+          "date": "2026-11-24 17:04:00",
+          "source": "newsfilecorp.com",
+          "url": "https://www.newsfilecorp.com/release/325741/Emerita-Announces-Date-for-Annual-General-and-Special-Meeting-of-Shareholders"
+        }
+      ],
+      "socialMediaMentions": [
+        {
+          "platform": "StockTwits",
+          "source": "real",
+          "mentionsFound": 30,
+          "activityLevel": "high",
+          "promotionRisk": "low"
+        }
+      ],
+      "overallPromotionScore": 2,
+      "promotionRiskLevel": "low",
+      "hasRealSocialEvidence": true,
+      "potentialPromoters": [],
+      "overallAssessment": "30 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 2/100.",
+      "coverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "StockTwits"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform",
+          "YouTube"
+        ],
+        "rateLimitedPlatforms": []
+      },
+      "scanDate": "2026-12-01"
+    },
+    {
+      "symbol": "KRFG",
+      "name": "King Resources, Inc",
+      "riskScore": 16,
+      "signals": [
+        "MICROCAP_PRICE",
+        "SMALL_MARKET_CAP",
+        "MICRO_LIQUIDITY",
+        "OTC_EXCHANGE",
+        "SPIKE_7D",
+        "VOLUME_EXPLOSION",
+        "SPIKE_3D",
+        "VOLUME_SURGE_3D",
+        "PRICE_ANOMALY",
+        "VOLUME_ANOMALY",
+        "EXTREME_SURGE",
+        "OVERBOUGHT_RSI",
+        "HIGH_VOLATILITY"
+      ],
+      "hasLegitimateNews": false,
+      "newsAnalysis": "The November 24 and December 1 entries contain only 8-K metadata and links. Without substantive filing contents, neither establishes a dated material event explaining the sharp price and volume increases.",
+      "recentNews": [],
+      "socialMediaMentions": [
+        {
+          "platform": "StockTwits",
+          "source": "real",
+          "mentionsFound": 30,
+          "activityLevel": "high",
+          "promotionRisk": "low"
+        }
+      ],
+      "overallPromotionScore": 7,
+      "promotionRiskLevel": "low",
+      "hasRealSocialEvidence": true,
+      "potentialPromoters": [
+        {
+          "platform": "StockTwits",
+          "username": "davidmoadel",
+          "postCount": 2,
+          "confidence": "medium"
+        }
+      ],
+      "overallAssessment": "30 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 7/100.",
+      "coverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "StockTwits",
+          "Multi-Platform"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform",
+          "YouTube"
+        ],
+        "rateLimitedPlatforms": []
+      },
+      "scanDate": "2026-12-01"
+    },
+    {
+      "symbol": "MNXXF",
+      "name": "Manganese X Energy Corp.",
+      "riskScore": 16,
+      "signals": [
+        "MICROCAP_PRICE",
+        "SMALL_MARKET_CAP",
+        "MICRO_LIQUIDITY",
+        "OTC_EXCHANGE",
+        "SPIKE_7D",
+        "SPIKE_3D",
+        "VOLUME_SURGE_3D",
+        "PRICE_ANOMALY",
+        "VOLUME_ANOMALY",
+        "HIGH_VOLATILITY"
+      ],
+      "hasLegitimateNews": false,
+      "newsAnalysis": "The November 30 releases report Battery Hill pre-feasibility results, including US$1.03 billion after-tax NPV, potentially relevant to trading. However, project economic estimates are not reported earnings or another permitted event category, and no eligible event-type/evidence pair is supplied.",
+      "recentNews": [
+        {
+          "title": "Manganese X Energy releases PFS showing US$1.03B NPV for Battery Hill project",
+          "date": "2026-11-30 08:46:48",
+          "source": "proactiveinvestors.com",
+          "url": "https://www.proactiveinvestors.com/companies/news/1102651"
+        },
+        {
+          "title": "RETRANSMISSION: Manganese X Energy Announces Battery Hill Pre-Feasibility Study with US$1.03 Billion After-Tax NPV10%, 39% After-Tax IRR and 2.5-Year Payback",
+          "date": "2026-11-30 07:00:00",
+          "source": "newsfilecorp.com",
+          "url": "https://www.newsfilecorp.com/release/326317/RETRANSMISSION-Manganese-X-Energy-Announces-Battery-Hill-PreFeasibility-Study-with-US1.03-Billion-AfterTax-NPV10-39-AfterTax-IRR-and-2.5Year-Payback"
+        },
+        {
+          "title": "Manganese X Energy Announces Battery Hill Pre-Feasibility Study with US$1.03 Billion After-Tax NPV10%, 39% After-Tax IRR and 2.5-Year Payback",
+          "date": "2026-11-30 00:15:00",
+          "source": "newsfilecorp.com",
+          "url": "https://www.newsfilecorp.com/release/326316/Manganese-X-Energy-Announces-Battery-Hill-PreFeasibility-Study-with-US1.03-Billion-AfterTax-NPV10-39-AfterTax-IRR-and-2.5Year-Payback"
+        }
+      ],
+      "socialMediaMentions": [
+        {
+          "platform": "StockTwits",
+          "source": "real",
+          "mentionsFound": 30,
+          "activityLevel": "high",
+          "promotionRisk": "low"
+        }
+      ],
+      "overallPromotionScore": 2,
+      "promotionRiskLevel": "low",
+      "hasRealSocialEvidence": true,
+      "potentialPromoters": [],
+      "overallAssessment": "30 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 2/100.",
+      "coverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "StockTwits"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform",
+          "YouTube"
+        ],
+        "rateLimitedPlatforms": []
+      },
+      "scanDate": "2026-12-01"
+    },
+    {
+      "symbol": "OGOFF",
+      "name": "Organto Foods Inc.",
+      "riskScore": 16,
+      "signals": [
+        "MICROCAP_PRICE",
+        "SMALL_MARKET_CAP",
+        "MICRO_LIQUIDITY",
+        "OTC_EXCHANGE",
+        "SPIKE_7D",
+        "VOLUME_EXPLOSION",
+        "SPIKE_3D",
+        "PRICE_ANOMALY",
+        "HIGH_VOLATILITY"
+      ],
+      "hasLegitimateNews": false,
+      "newsAnalysis": "The December 1 item supplies only an earnings-call transcript title, with no reported results, guidance, or substantive transcript content. It does not substantiate a material event explaining the price and volume increases.",
+      "recentNews": [
+        {
+          "title": "Organto Foods Inc. (OGOFF) Q3 2026 Earnings Call Transcript",
+          "date": "2026-12-01 16:41:20",
+          "source": "seekingalpha.com",
+          "url": "https://seekingalpha.com/article/4973716-organto-foods-inc-ogoff-q3-2026-earnings-call-transcript"
+        }
+      ],
+      "socialMediaMentions": [
+        {
+          "platform": "StockTwits",
+          "source": "real",
+          "mentionsFound": 12,
+          "activityLevel": "high",
+          "promotionRisk": "low"
+        }
+      ],
+      "overallPromotionScore": 13,
+      "promotionRiskLevel": "low",
+      "hasRealSocialEvidence": true,
+      "potentialPromoters": [
+        {
+          "platform": "StockTwits",
+          "username": "Atrium_Research",
+          "postCount": 3,
+          "confidence": "medium"
+        }
+      ],
+      "overallAssessment": "12 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 13/100.",
+      "coverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "StockTwits"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform",
+          "YouTube"
+        ],
+        "rateLimitedPlatforms": [
+          "Multi-Platform"
+        ]
+      },
+      "scanDate": "2026-12-01"
+    }
+  ]
+}
