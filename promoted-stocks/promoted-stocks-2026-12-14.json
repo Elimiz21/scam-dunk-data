@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-14",
+  "totalHighRiskStocks": 161,
+  "promotedStocks": [
+    {
+      "symbol": "MGNC",
+      "name": "Mag Magna Corp.",
+      "riskScore": 17,
+      "price": 0.0167,
+      "marketCap": "105K",
+      "tier": "STRUCTURAL",
+      "platforms": [
+        "StockTwits"
+      ],
+      "redFlags": [
+        "Stock price is below $5 ($0.02), often associated with penny stocks and higher manipulation risk",
+        "Small market cap ($0.1M) - small caps are more vulnerable to manipulation",
+        "Very low trading liquidity ($10K daily volume) - easier to manipulate prices",
+        "Traded on OTC markets (OTC) - less regulatory oversight than major exchanges",
+        "Extreme price spike of 120% in the last 7 trading days - classic pump pattern",
+        "Trading volume is 14.8x the 30-day average - extreme unusual activity",
+        "Price spiked 89% then dropped 70% from its peak - classic pump-and-dump pattern",
+        "Price surged 234.0% in 3 days",
+        "3-day volume 5.5x above 30-day average",
+        "Extreme price movement detected (Z-score: 10.7) - statistically unusual price behavior",
+        "Unusual trading volume: 116.3x normal - could signal coordinated buying",
+        "Extreme price surge: 120% gain - rapid appreciation without clear catalyst",
+        "High volatility: 49.5% daily swings - erratic price movement increases risk"
+      ],
+      "sources": [
+        "StockTwits: 30 mentions (real)"
+      ],
+      "assessment": "30 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 2/100.",
+      "socialCoverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "YouTube",
+          "StockTwits",
+          "Multi-Platform"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform"
+        ],
+        "rateLimitedPlatforms": []
+      }
+    },
+    {
+      "symbol": "OPTI",
+      "name": "Optec International, Inc.",
+      "riskScore": 17,
+      "price": 0.0022,
+      "marketCap": "10.4M",
+      "tier": "STRUCTURAL",
+      "platforms": [
+        "StockTwits"
+      ],
+      "redFlags": [
+        "Stock price is below $5 ($0.00), often associated with penny stocks and higher manipulation risk",
+        "Small market cap ($10.4M) - small caps are more vulnerable to manipulation",
+        "Very low trading liquidity ($21K daily volume) - easier to manipulate prices",
+        "Traded on OTC markets (OTC) - less regulatory oversight than major exchanges",
+        "Extreme price spike of 83% in the last 7 trading days - classic pump pattern",
+        "Trading volume is 4.2x the 30-day average - extreme unusual activity",
+        "Price surged 37.5% in 3 days",
+        "3-day volume 4.2x above 30-day average",
+        "Significant price anomaly detected (Z-score: 3.1) - statistically unusual price behavior",
+        "Unusual trading volume: 12.4x normal - could signal coordinated buying",
+        "Overbought conditions (RSI: 71) - price may be unsustainably high",
+        "High volatility: 15.9% daily swings - erratic price movement increases risk"
+      ],
+      "sources": [
+        "StockTwits: 30 mentions (real)"
+      ],
+      "assessment": "30 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 4/100.",
+      "socialCoverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "YouTube",
+          "StockTwits"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform"
+        ],
+        "rateLimitedPlatforms": []
+      }
+    },
+    {
+      "symbol": "AITX",
+      "name": "Artificial Intelligence Technology Solutions Inc.",
+      "riskScore": 16,
+      "price": 0.0002,
+      "marketCap": "43K",
+      "tier": "STRUCTURAL",
+      "platforms": [
+        "StockTwits",
+        "YouTube"
+      ],
+      "redFlags": [
+        "Stock price is below $5 ($0.00), often associated with penny stocks and higher manipulation risk",
+        "Small market cap ($0.0M) - small caps are more vulnerable to manipulation",
+        "Very low trading liquidity ($72K daily volume) - easier to manipulate prices",
+        "Traded on OTC markets (OTC) - less regulatory oversight than major exchanges",
+        "Trading volume is 3.5x the 30-day average - unusual activity",
+        "Price spiked 50% then dropped 33% from its peak - classic pump-and-dump pattern",
+        "3-day volume 2.0x above 30-day average",
+        "Extreme price movement detected (Z-score: 4.4) - statistically unusual price behavior",
+        "Unusual trading volume: 20.1x normal - could signal coordinated buying",
+        "High volatility: 55.2% daily swings - erratic price movement increases risk"
+      ],
+      "sources": [
+        "StockTwits: 31 mentions (real)",
+        "YouTube: 1 mentions (real)"
+      ],
+      "assessment": "32 mentions retained across 2 platform(s). Coverage: partial; avg promotion score: 8/100.",
+      "socialCoverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "YouTube",
+          "StockTwits",
+          "Multi-Platform"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform"
+        ],
+        "rateLimitedPlatforms": []
+      }
+    },
+    {
+      "symbol": "APCX",
+      "name": "AppTech Payments Corp.",
+      "riskScore": 16,
+      "price": 0.125,
+      "marketCap": "5.3M",
+      "tier": "STRUCTURAL",
+      "platforms": [
+        "StockTwits"
+      ],
+      "redFlags": [
+        "Stock price is below $5 ($0.13), often associated with penny stocks and higher manipulation risk",
+        "Small market cap ($5.3M) - small caps are more vulnerable to manipulation",
+        "Very low trading liquidity ($9K daily volume) - easier to manipulate prices",
+        "Traded on OTC markets (OTC) - less regulatory oversight than major exchanges",
+        "Extreme price spike of 74% in the last 7 trading days - classic pump pattern",
+        "Trading volume is 3.2x the 30-day average - unusual activity",
+        "Price surged 50.6% in 3 days",
+        "3-day volume 3.5x above 30-day average",
+        "Extreme price movement detected (Z-score: 5.2) - statistically unusual price behavior",
+        "Unusual trading volume: 8.4x normal - could signal coordinated buying",
+        "Overbought conditions (RSI: 72) - price may be unsustainably high",
+        "High volatility: 13.0% daily swings - erratic price movement increases risk"
+      ],
+      "sources": [
+        "StockTwits: 24 mentions (real)"
+      ],
+      "assessment": "24 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 14/100.",
+      "socialCoverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "YouTube",
+          "StockTwits"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform"
+        ],
+        "rateLimitedPlatforms": [
+          "Multi-Platform"
+        ]
+      }
+    },
+    {
+      "symbol": "CLOQ",
+      "name": "Cyberloq Technologies, Inc.",
+      "riskScore": 16,
+      "price": 0.12322,
+      "marketCap": "14.4M",
+      "tier": "STRUCTURAL",
+      "platforms": [
+        "StockTwits"
+      ],
+      "redFlags": [
+        "Stock price is below $5 ($0.12), often associated with penny stocks and higher manipulation risk",
+        "Small market cap ($14.4M) - small caps are more vulnerable to manipulation",
+        "Very low trading liquidity ($2K daily volume) - easier to manipulate prices",
+        "Traded on OTC markets (OTC) - less regulatory oversight than major exchanges",
+        "Trading volume is 7.6x the 30-day average - extreme unusual activity",
+        "Price spiked 51% then dropped 38% from its peak - classic pump-and-dump pattern",
+        "Price surged 27.4% in 3 days",
+        "Significant price anomaly detected (Z-score: -3.9) - statistically unusual price behavior",
+        "Unusual trading volume: 31.9x normal - could signal coordinated buying",
+        "High volatility: 18.3% daily swings - erratic price movement increases risk"
+      ],
+      "sources": [
+        "StockTwits: 30 mentions (real)"
+      ],
+      "assessment": "30 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 6/100.",
+      "socialCoverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "StockTwits"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform",
+          "YouTube"
+        ],
+        "rateLimitedPlatforms": []
+      }
+    },
+    {
+      "symbol": "SIGY",
+      "name": "Sigyn Therapeutics, Inc.",
+      "riskScore": 16,
+      "price": 0.03,
+      "marketCap": "162K",
+      "tier": "STRUCTURAL",
+      "platforms": [
+        "StockTwits"
+      ],
+      "redFlags": [
+        "Stock price is below $5 ($0.03), often associated with penny stocks and higher manipulation risk",
+        "Small market cap ($0.2M) - small caps are more vulnerable to manipulation",
+        "Very low trading liquidity ($0K daily volume) - easier to manipulate prices",
+        "Traded on OTC markets (OTC) - less regulatory oversight than major exchanges",
+        "Trading volume is 4.1x the 30-day average - extreme unusual activity",
+        "Price spiked 36% then dropped 21% from its peak - classic pump-and-dump pattern",
+        "3-day volume 3.8x above 30-day average",
+        "Unusual trading volume: 3.1x normal - could signal coordinated buying",
+        "High volatility: 10.8% daily swings - erratic price movement increases risk"
+      ],
+      "sources": [
+        "StockTwits: 28 mentions (real)"
+      ],
+      "assessment": "28 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 7/100.",
+      "socialCoverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "StockTwits"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform",
+          "YouTube"
+        ],
+        "rateLimitedPlatforms": [
+          "Multi-Platform"
+        ]
+      }
+    },
+    {
+      "symbol": "AVLNF",
+      "name": "Avalon Advanced Materials Inc.",
+      "riskScore": 15,
+      "price": 2.26,
+      "marketCap": "10.5M",
+      "tier": "STRUCTURAL",
+      "platforms": [
+        "StockTwits"
+      ],
+      "redFlags": [
+        "Stock price is below $5 ($2.26), often associated with penny stocks and higher manipulation risk",
+        "Small market cap ($10.5M) - small caps are more vulnerable to manipulation",
+        "Very low trading liquidity ($8K daily volume) - easier to manipulate prices",
+        "Traded on OTC markets (OTC) - less regulatory oversight than major exchanges",
+        "Trading volume is 2.8x the 30-day average - unusual activity",
+        "Price spiked 26% then dropped 36% from its peak - classic pump-and-dump pattern",
+        "3-day volume 3.0x above 30-day average",
+        "Volume increasing for 3+ consecutive days",
+        "Unusual trading volume: 4.5x normal - could signal coordinated buying",
+        "High volatility: 6.5% daily swings - erratic price movement increases risk"
+      ],
+      "sources": [
+        "StockTwits: 30 mentions (real)"
+      ],
+      "assessment": "30 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 4/100.",
+      "socialCoverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "StockTwits"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform",
+          "YouTube"
+        ],
+        "rateLimitedPlatforms": []
+      }
+    },
+    {
+      "symbol": "CFOR",
+      "name": "CapForce Inc.",
+      "riskScore": 15,
+      "price": 3.8,
+      "marketCap": "36.8M",
+      "tier": "STRUCTURAL",
+      "platforms": [
+        "StockTwits"
+      ],
+      "redFlags": [
+        "Stock price is below $5 ($3.80), often associated with penny stocks and higher manipulation risk",
+        "Small market cap ($36.8M) - small caps are more vulnerable to manipulation",
+        "Very low trading liquidity ($19K daily volume) - easier to manipulate prices",
+        "Traded on OTC markets (OTC) - less regulatory oversight than major exchanges",
+        "Trading volume is 3.5x the 30-day average - unusual activity",
+        "Price spiked 42% then dropped 48% from its peak - classic pump-and-dump pattern",
+        "3-day volume 2.8x above 30-day average",
+        "Unusual trading volume: 7.9x normal - could signal coordinated buying",
+        "High volatility: 27.3% daily swings - erratic price movement increases risk"
+      ],
+      "sources": [
+        "StockTwits: 32 mentions (real)"
+      ],
+      "assessment": "32 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 7/100.",
+      "socialCoverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "StockTwits",
+          "Multi-Platform"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform",
+          "YouTube"
+        ],
+        "rateLimitedPlatforms": []
+      }
+    }
+  ]
+}
