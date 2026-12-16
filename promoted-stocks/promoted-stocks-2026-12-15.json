@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-15",
+  "totalHighRiskStocks": 169,
+  "promotedStocks": [
+    {
+      "symbol": "APCX",
+      "name": "AppTech Payments Corp.",
+      "riskScore": 17,
+      "price": 0.22,
+      "marketCap": "9.3M",
+      "tier": "STRUCTURAL",
+      "platforms": [
+        "StockTwits"
+      ],
+      "redFlags": [
+        "Stock price is below $5 ($0.22), often associated with penny stocks and higher manipulation risk",
+        "Small market cap ($9.3M) - small caps are more vulnerable to manipulation",
+        "Very low trading liquidity ($19K daily volume) - easier to manipulate prices",
+        "Traded on OTC markets (OTC) - less regulatory oversight than major exchanges",
+        "Extreme price spike of 173% in the last 7 trading days - classic pump pattern",
+        "Trading volume is 4.4x the 30-day average - extreme unusual activity",
+        "Price surged 144.4% in 3 days",
+        "3-day volume 4.1x above 30-day average",
+        "Price gains accelerating over 3 consecutive days (144.4% total)",
+        "Extreme price movement detected (Z-score: 11.2) - statistically unusual price behavior",
+        "Unusual trading volume: 8.2x normal - could signal coordinated buying",
+        "Extreme price surge: 173% gain - rapid appreciation without clear catalyst",
+        "Extremely overbought (RSI: 86) - price may be unsustainably high",
+        "High volatility: 22.9% daily swings - erratic price movement increases risk"
+      ],
+      "sources": [
+        "StockTwits: 24 mentions (real)"
+      ],
+      "assessment": "24 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 14/100.",
+      "socialCoverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "YouTube",
+          "StockTwits"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform"
+        ],
+        "rateLimitedPlatforms": [
+          "Multi-Platform"
+        ]
+      }
+    },
+    {
+      "symbol": "HRAL",
+      "name": "Hear AtLast Holdings, Inc.",
+      "riskScore": 17,
+      "price": 0.0004,
+      "marketCap": "0K",
+      "tier": "STRUCTURAL",
+      "platforms": [
+        "StockTwits"
+      ],
+      "redFlags": [
+        "Stock price is below $5 ($0.00), often associated with penny stocks and higher manipulation risk",
+        "Small market cap ($0.0M) - small caps are more vulnerable to manipulation",
+        "Very low trading liquidity ($0K daily volume) - easier to manipulate prices",
+        "Traded on OTC markets (OTC) - less regulatory oversight than major exchanges",
+        "Extreme price spike of 33% in the last 7 trading days - classic pump pattern",
+        "Trading volume is 12.1x the 30-day average - extreme unusual activity",
+        "Price surged 33.3% in 3 days",
+        "3-day volume 8.1x above 30-day average",
+        "Unusual price movement detected (Z-score: 2.6) - may indicate manipulation",
+        "Unusual trading volume: 31.6x normal - could signal coordinated buying",
+        "Extremely overbought (RSI: 100) - price may be unsustainably high",
+        "High volatility: 8.6% daily swings - erratic price movement increases risk"
+      ],
+      "sources": [
+        "StockTwits: 30 mentions (real)"
+      ],
+      "assessment": "30 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 4/100.",
+      "socialCoverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "YouTube",
+          "StockTwits"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform"
+        ],
+        "rateLimitedPlatforms": [
+          "Multi-Platform"
+        ]
+      }
+    },
+    {
+      "symbol": "MGNC",
+      "name": "Mag Magna Corp.",
+      "riskScore": 17,
+      "price": 0.0155,
+      "marketCap": "97K",
+      "tier": "STRUCTURAL",
+      "platforms": [
+        "StockTwits"
+      ],
+      "redFlags": [
+        "Stock price is below $5 ($0.02), often associated with penny stocks and higher manipulation risk",
+        "Small market cap ($0.1M) - small caps are more vulnerable to manipulation",
+        "Very low trading liquidity ($10K daily volume) - easier to manipulate prices",
+        "Traded on OTC markets (OTC) - less regulatory oversight than major exchanges",
+        "Extreme price spike of 121% in the last 7 trading days - classic pump pattern",
+        "Trading volume is 14.6x the 30-day average - extreme unusual activity",
+        "Price spiked 50% then dropped 59% from its peak - classic pump-and-dump pattern",
+        "Price surged 247.9% in 3 days",
+        "3-day volume 3.6x above 30-day average",
+        "Extreme price movement detected (Z-score: 10.7) - statistically unusual price behavior",
+        "Unusual trading volume: 109.6x normal - could signal coordinated buying",
+        "Extreme price surge: 121% gain - rapid appreciation without clear catalyst",
+        "High volatility: 49.4% daily swings - erratic price movement increases risk"
+      ],
+      "sources": [
+        "StockTwits: 30 mentions (real)"
+      ],
+      "assessment": "30 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 2/100.",
+      "socialCoverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "YouTube",
+          "StockTwits",
+          "Multi-Platform"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform"
+        ],
+        "rateLimitedPlatforms": []
+      }
+    },
+    {
+      "symbol": "AITX",
+      "name": "Artificial Intelligence Technology Solutions Inc.",
+      "riskScore": 16,
+      "price": 0.0001,
+      "marketCap": "43K",
+      "tier": "STRUCTURAL",
+      "platforms": [
+        "StockTwits",
+        "YouTube"
+      ],
+      "redFlags": [
+        "Stock price is below $5 ($0.00), often associated with penny stocks and higher manipulation risk",
+        "Small market cap ($0.0M) - small caps are more vulnerable to manipulation",
+        "Very low trading liquidity ($37K daily volume) - easier to manipulate prices",
+        "Traded on OTC markets (OTC) - less regulatory oversight than major exchanges",
+        "Trading volume is 3.7x the 30-day average - unusual activity",
+        "Price spiked 200% then dropped 67% from its peak - classic pump-and-dump pattern",
+        "Extreme price movement detected (Z-score: 4.3) - statistically unusual price behavior",
+        "Unusual trading volume: 8.8x normal - could signal coordinated buying",
+        "High volatility: 55.2% daily swings - erratic price movement increases risk"
+      ],
+      "sources": [
+        "StockTwits: 32 mentions (real)",
+        "YouTube: 1 mentions (real)"
+      ],
+      "assessment": "33 mentions retained across 2 platform(s). Coverage: partial; avg promotion score: 4/100.",
+      "socialCoverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "YouTube",
+          "StockTwits"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform"
+        ],
+        "rateLimitedPlatforms": []
+      }
+    },
+    {
+      "symbol": "AIRDF",
+      "name": "Rocket Doctor AI Inc.",
+      "riskScore": 15,
+      "price": 0.19786,
+      "marketCap": "20.0M",
+      "tier": "STRUCTURAL",
+      "platforms": [
+        "StockTwits"
+      ],
+      "redFlags": [
+        "Stock price is below $5 ($0.20), often associated with penny stocks and higher manipulation risk",
+        "Small market cap ($20.0M) - small caps are more vulnerable to manipulation",
+        "Very low trading liquidity ($15K daily volume) - easier to manipulate prices",
+        "Traded on OTC markets (OTC) - less regulatory oversight than major exchanges",
+        "Price spiked 28% then dropped 36% from its peak - classic pump-and-dump pattern",
+        "3-day volume 2.3x above 30-day average",
+        "Unusual trading volume: 12.8x normal - could signal coordinated buying",
+        "High volatility: 8.3% daily swings - erratic price movement increases risk"
+      ],
+      "sources": [
+        "StockTwits: 30 mentions (real)"
+      ],
+      "assessment": "30 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 9/100.",
+      "socialCoverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "StockTwits",
+          "Multi-Platform"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform",
+          "YouTube"
+        ],
+        "rateLimitedPlatforms": []
+      }
+    },
+    {
+      "symbol": "CFOR",
+      "name": "CapForce Inc.",
+      "riskScore": 15,
+      "price": 3.19,
+      "marketCap": "33.5M",
+      "tier": "STRUCTURAL",
+      "platforms": [
+        "StockTwits"
+      ],
+      "redFlags": [
+        "Stock price is below $5 ($3.19), often associated with penny stocks and higher manipulation risk",
+        "Small market cap ($33.5M) - small caps are more vulnerable to manipulation",
+        "Very low trading liquidity ($17K daily volume) - easier to manipulate prices",
+        "Traded on OTC markets (OTC) - less regulatory oversight than major exchanges",
+        "Trading volume is 3.4x the 30-day average - unusual activity",
+        "Price spiked 102% then dropped 47% from its peak - classic pump-and-dump pattern",
+        "3-day volume 2.6x above 30-day average",
+        "Unusual trading volume: 7.7x normal - could signal coordinated buying",
+        "High volatility: 25.0% daily swings - erratic price movement increases risk"
+      ],
+      "sources": [
+        "StockTwits: 30 mentions (real)"
+      ],
+      "assessment": "30 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 9/100.",
+      "socialCoverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "StockTwits"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform",
+          "YouTube"
+        ],
+        "rateLimitedPlatforms": [
+          "Multi-Platform"
+        ]
+      }
+    }
+  ]
+}
