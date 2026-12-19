@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-18",
+  "totalStocksScanned": 7440,
+  "byRiskLevel": {
+    "LOW": 1298,
+    "MEDIUM": 5962,
+    "HIGH": 180,
+    "INSUFFICIENT": 0
+  },
+  "highRiskBeforeFilters": 180,
+  "filteredByMarketCap": 1,
+  "filteredByVolume": 8,
+  "filteredByNews": 22,
+  "newsFilterSkipped": 0,
+  "remainingSuspicious": 49,
+  "activeSchemes": 0,
+  "newSchemes": 0,
+  "processingTimeMinutes": 276,
+  "newsAnalysisMetrics": {
+    "configuredCandidateCap": 9007199254740991,
+    "configuredBatchSize": 10,
+    "eligibleRecords": 7440,
+    "uniqueInstruments": 7440,
+    "duplicateInstrumentRecords": 0,
+    "candidatesSelected": 7440,
+    "candidatesDeferred": 0,
+    "candidatesWithoutEvidence": 3288,
+    "plannedModelCallUpperBound": 1488,
+    "modelCallsMade": 733,
+    "failedModelCalls": 0,
+    "unavailableModelBatches": 0,
+    "promptTokens": 7621761,
+    "completionTokens": 245811,
+    "estimatedCostUsd": 17.701632
+  }
+}

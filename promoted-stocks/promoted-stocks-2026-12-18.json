@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-18",
+  "totalHighRiskStocks": 180,
+  "promotedStocks": [
+    {
+      "symbol": "APCX",
+      "name": "AppTech Payments Corp.",
+      "riskScore": 16,
+      "price": 0.16,
+      "marketCap": "6.7M",
+      "tier": "STRUCTURAL",
+      "platforms": [
+        "StockTwits"
+      ],
+      "redFlags": [
+        "Stock price is below $5 ($0.16), often associated with penny stocks and higher manipulation risk",
+        "Small market cap ($6.7M) - small caps are more vulnerable to manipulation",
+        "Very low trading liquidity ($15K daily volume) - easier to manipulate prices",
+        "Traded on OTC markets (OTC) - less regulatory oversight than major exchanges",
+        "Extreme price spike of 93% in the last 7 trading days - classic pump pattern",
+        "Trading volume is 3.9x the 30-day average - unusual activity",
+        "Price spiked 232% then dropped 32% from its peak - classic pump-and-dump pattern",
+        "Extreme price movement detected (Z-score: 10.5) - statistically unusual price behavior",
+        "Unusual trading volume: 7.5x normal - could signal coordinated buying",
+        "High volatility: 23.5% daily swings - erratic price movement increases risk"
+      ],
+      "sources": [
+        "StockTwits: 24 mentions (real)"
+      ],
+      "assessment": "24 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 11/100.",
+      "socialCoverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "YouTube",
+          "StockTwits"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform"
+        ],
+        "rateLimitedPlatforms": [
+          "Multi-Platform"
+        ]
+      }
+    },
+    {
+      "symbol": "AREB",
+      "name": "American Rebel Holdings, Inc.",
+      "riskScore": 16,
+      "price": 0.0135,
+      "marketCap": "328K",
+      "tier": "STRUCTURAL",
+      "platforms": [
+        "StockTwits"
+      ],
+      "redFlags": [
+        "Stock price is below $5 ($0.01), often associated with penny stocks and higher manipulation risk",
+        "Small market cap ($0.3M) - small caps are more vulnerable to manipulation",
+        "Very low trading liquidity ($33K daily volume) - easier to manipulate prices",
+        "Traded on OTC markets (OTC) - less regulatory oversight than major exchanges",
+        "Trading volume is 2.6x the 30-day average - unusual activity",
+        "Price surged 28.6% in 3 days",
+        "3-day volume 3.5x above 30-day average",
+        "Extreme price movement detected (Z-score: 4.9) - statistically unusual price behavior",
+        "Unusual trading volume: 24.9x normal - could signal coordinated buying",
+        "High volatility: 19.2% daily swings - erratic price movement increases risk"
+      ],
+      "sources": [
+        "StockTwits: 31 mentions (real)"
+      ],
+      "assessment": "31 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 8/100.",
+      "socialCoverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "StockTwits"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform",
+          "YouTube"
+        ],
+        "rateLimitedPlatforms": [
+          "Multi-Platform"
+        ]
+      }
+    },
+    {
+      "symbol": "HRAL",
+      "name": "Hear AtLast Holdings, Inc.",
+      "riskScore": 16,
+      "price": 0.0003,
+      "marketCap": "0K",
+      "tier": "STRUCTURAL",
+      "platforms": [
+        "StockTwits"
+      ],
+      "redFlags": [
+        "Stock price is below $5 ($0.00), often associated with penny stocks and higher manipulation risk",
+        "Small market cap ($0.0M) - small caps are more vulnerable to manipulation",
+        "Very low trading liquidity ($1K daily volume) - easier to manipulate prices",
+        "Traded on OTC markets (OTC) - less regulatory oversight than major exchanges",
+        "Trading volume is 34.8x the 30-day average - extreme unusual activity",
+        "Price spiked 67% then dropped 40% from its peak - classic pump-and-dump pattern",
+        "3-day volume 4.2x above 30-day average",
+        "Unusual price movement detected (Z-score: 2.7) - may indicate manipulation",
+        "Unusual trading volume: 35.1x normal - could signal coordinated buying",
+        "High volatility: 11.1% daily swings - erratic price movement increases risk"
+      ],
+      "sources": [
+        "StockTwits: 30 mentions (real)"
+      ],
+      "assessment": "30 mentions retained across 1 platform(s). Coverage: partial; avg promotion score: 4/100.",
+      "socialCoverage": {
+        "status": "PARTIAL",
+        "searchedPlatforms": [
+          "Discord",
+          "StockTwits",
+          "Multi-Platform"
+        ],
+        "incompletePlatforms": [
+          "Multi-Platform",
+          "YouTube"
+        ],
+        "rateLimitedPlatforms": []
+      }
+    }
+  ]
+}
